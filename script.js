@@ -23,7 +23,7 @@ const SITE = {
   profile: {
     name: "Stuthi Kanthesh Sorab",          // <- your full name
     age: 20,                                // <- your age
-    birthDate: "",                          // <- OPTIONAL "YYYY-MM-DD". If filled, age updates itself every birthday!
+    birthDate: "30-08-2006",                          // <- OPTIONAL "YYYY-MM-DD". If filled, age updates itself every birthday!
     qualification: "B.E. in Computer Science & Engineering",
     headline: "Not just a name. A story, a mind, and a thousand ambitions.",
     intro: "I'm a computer science student from Mysuru who loves turning ideas into things you can see, click and feel. Part coder, part creative, and always becoming. This is my corner of the internet, so you can meet me properly.",
