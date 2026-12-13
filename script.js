@@ -27,7 +27,7 @@ const SITE = {
     qualification: "B.E. in Computer Science & Engineering",
     headline: "Not just a name. A story, a mind, and a thousand ambitions.",
     intro: "I'm a computer science student from Mysuru who loves turning ideas into things you can see, click and feel. Part coder, part creative, and always becoming. This is my corner of the internet, so you can meet me properly.",
-    photo: "assets/photo.jpg",              // <- your photo (replace the file, keep the name)
+    photo: "photo.jpg",              // <- your photo (replace the file, keep the name)
     photoAlt: "Portrait of Stuthi Kanthesh Sorab"
   },
 
@@ -80,8 +80,8 @@ const SITE = {
         period: "Jul – Sep 2026",
         detail: "Completed a month of training in Artificial Intelligence followed by a month-long AI internship with Mindenious, certified for diligence, consistency, determination, active participation and innovation. Hands-on learning that took AI from classroom theory to practice.",
         certificates: [
-          { label: "Training certificate (MIND-TRN-4124)",   image: "assets/cert-training.jpg" },
-          { label: "Internship certificate (MIND-INT-4124)", image: "assets/cert-internship.jpg" }
+          { label: "Training certificate (MIND-TRN-4124)",   image: "cert-training.jpg" },
+          { label: "Internship certificate (MIND-INT-4124)", image: "cert-internship.jpg" }
         ]
       },
       {
